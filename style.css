@@ -1,0 +1,31 @@
+/* Milk Ledger palette (docs/standards/design.md section 3). */
+:root {
+  --paper: #F4EFE6; --card: #FBF8F2; --ink: #1E1A16; --ink-soft: #6B6158; --rule: #DDD3C4; --accent: #B83F24;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #15110D; --card: #201A14; --ink: #F1E6D6; --ink-soft: #A89A88; --rule: #3A3129; --accent: #F0A04B; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 24px 16px 64px; }
+nav { display: flex; gap: 20px; flex-wrap: wrap; font-size: .95rem; padding-bottom: 12px; border-bottom: 1px solid var(--rule); margin-bottom: 32px; }
+nav a { color: var(--ink); text-decoration: none; }
+nav a:first-child { font-weight: 600; }
+nav a[aria-current="page"] { color: var(--accent); }
+a { color: var(--accent); }
+h1, h2, .serif { font-family: ui-serif, "New York", Georgia, "Times New Roman", serif; font-weight: 600; }
+h1 { font-size: 2.2rem; line-height: 1.15; margin: .1em 0 .4em; }
+h2 { font-size: 1.35rem; line-height: 1.3; margin: 2em 0 .5em; }
+h3 { font-size: 1.05rem; margin: 1.4em 0 .3em; }
+.eyebrow { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-soft); margin: 0; }
+.lead { font-size: 1.15rem; color: var(--ink); }
+.muted { color: var(--ink-soft); font-size: .9rem; }
+.card { background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 4px 20px; margin: 20px 0; }
+.ledger { list-style: none; padding: 0; margin: 0; }
+.ledger li { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.ledger li:last-child { border-bottom: 0; }
+.ledger strong { display: block; }
+.tag { font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); font-weight: 600; margin-left: 6px; }
+.status { display: inline-block; border: 1px solid var(--rule); border-radius: 999px; padding: 6px 14px; font-size: .95rem; background: var(--card); }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--rule); }
